@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         WAR_FILE = 'target/untitled.war'
-        TOMCAT_WEBAPPS = ''
+        TOMCAT_WEBAPPS = 'C:\\Users\\Dhruv Hogade\\Downloads\\apache-tomcat-10.1.57\\apache-tomcat-10.1.57\\webapps'
     }
 
     stages {
